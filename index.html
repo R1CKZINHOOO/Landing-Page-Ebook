@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Do Aperto à Liberdade Financeira</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #050d05;
+        color: #90a955;
+        overflow-x: hidden;
+      }
+      
+      .grain-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+        opacity: 0.04;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .text-gradient {
+        background: linear-gradient(135deg, #ffffff 30%, #90a955 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      @keyframes float-element {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        33% { transform: translate(10px, -15px) rotate(2deg); }
+        66% { transform: translate(-10px, 10px) rotate(-2deg); }
+      }
+
+      @keyframes rotate-slow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      @keyframes beam-up {
+        0% { transform: translateY(100%) scaleX(1); opacity: 0; }
+        20% { opacity: 0.2; }
+        80% { opacity: 0.2; }
+        100% { transform: translateY(-300%) scaleX(1.5); opacity: 0; }
+      }
+
+      @keyframes sheen {
+        0% { transform: translateX(-200%) skewX(-25deg); }
+        30% { transform: translateX(250%) skewX(-25deg); }
+        100% { transform: translateX(250%) skewX(-25deg); }
+      }
+
+      .animate-float {
+        animation: float-element 10s ease-in-out infinite;
+      }
+
+      .animate-rotate-slow {
+        animation: rotate-slow 60s linear infinite;
+      }
+
+      .btn-glow {
+        box-shadow: 0 0 20px rgba(79, 119, 45, 0.3);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .btn-glow:hover {
+        box-shadow: 0 0 40px rgba(144, 169, 85, 0.6);
+        transform: translateY(-4px) scale(1.02);
+      }
+
+      .mask-aura {
+        mask-image: radial-gradient(circle at center, black 0%, rgba(0,0,0,0.8) 50%, transparent 100%);
+        -webkit-mask-image: radial-gradient(circle at center, black 0%, rgba(0,0,0,0.8) 50%, transparent 100%);
+      }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react/": "https://esm.sh/react@19.0.0/",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/": "https://esm.sh/react-dom@19.0.0/",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0?external=react",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+  </head>
+  <body class="bg-[#050d05] selection:bg-[#4f772d] selection:text-white relative">
+    <div id="root"></div>
+  </body>
+</html>
